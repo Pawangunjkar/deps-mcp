@@ -10,7 +10,7 @@ from __future__ import annotations
 
 from mcp.server.fastmcp import FastMCP
 
-from deps_client import detect, github_advisories, maven_tree, npm_audit, python_packages
+from deps_mcp.deps_client import detect, github_advisories, maven_tree, npm_audit, python_packages
 
 mcp = FastMCP(
     "deps",
